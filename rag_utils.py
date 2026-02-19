@@ -16,7 +16,7 @@ class RAGUtils:
                 docs.extend(loader.load())
             else:
                 print(f"Arquivo {path} não encontrado.")
-        text_splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
+        text_splitter = RecursiveCharacterTextSplitter(chunk_size=600, chunk_overlap=200)
 
         split = text_splitter.split_documents(docs)
 

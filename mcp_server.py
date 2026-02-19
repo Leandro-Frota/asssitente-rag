@@ -8,7 +8,15 @@ load_dotenv()
 
 mcp = FastMCP("servidor de mcp para geriCare")
 
-arquivos_pdf = ["GeriCare.pdf"]
+arquivos_pdf = ["01_posicionamento_institucional.md",
+                "02_padrao_de_comunicacao_whatsapp.md",
+                "03_beneficios_geriatria.md",
+                "04_objecoes_comuns.md",
+                "05_fluxo_primeiro_contato.md",
+                "06_fluxo_followup.md",
+                "07_resgate_pacientes.md",
+                "08_boas_praticas_comerciais.md",
+                "08_boas_praticas_comerciais.md",]
 
 print('Carrgegando documentos e criando RAGUtils...')
 rag_engine = RAGUtils(pdf_paths=arquivos_pdf)
