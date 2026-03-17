@@ -64,11 +64,10 @@ def gerar_resposta(user_message, chat_history):
 
 demo = gr.ChatInterface(
     fn=gerar_resposta,
-    title="geriCare - Assistente institucional sênior para consultórios geriátricos",
-    description="Assistente Institucional Sênior para Padronização, Treinamento e Excelência em Atendimento Geriátrico via WhatsApp.",
+    title="GeriCare — Assistente Virtual de Atendimento em Geriatria",
+    description="Assistente virtual desenvolvido para realizar o primeiro atendimento de pacientes e familiares via WhatsApp, oferecendo acolhimento, informações claras sobre o atendimento geriátrico e apoio no agendamento de consultas.",
 )
 
 if __name__ == "__main__":
     demo.launch(share=True)
 
-#teste#
