@@ -32,6 +32,6 @@ class RAGUtils:
         self.retriever = self.vectorstore.as_retriever(search_kwargs={"k": 3})
         print("RAGUtils inicializado com sucesso.")
 
-def buscar_contexto(self, query):
-    docs = self.retriever.invoke(query)
-    return "\n\n".join([doc.page_content for doc in docs])
+    def buscar_contexto(self, query):
+        docs = self.retriever.invoke(query)
+        return "\n\n".join([doc.page_content for doc in docs])
